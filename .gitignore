@@ -1,0 +1,9 @@
+# Operating-system and editor artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local documentation tooling
+node_modules/
+_site/
