@@ -2,7 +2,7 @@
 
 Vulkan 后端不是“把 C++ for 循环放到显卡上”。它需要显式处理设备、内存、shader、pipeline 和命令提交。ncnn 将这些复杂性集中在 `src/gpu.*`、`src/pipeline.*`、`src/command.*`、`src/simplevk.*` 与 `src/layer/vulkan/`，让应用层仍能使用 `Net` / `Extractor`。
 
-如果还不熟悉 GPU API，请先读[第 0 章](00-先修概念与术语.md)的 CPU/GPU/API 部分和[第 10 章](10-Vulkan-GPU.md)的 Vulkan 入门。本章只解释“这些概念在 ncnn 源码中由谁实现”。
+如果还不熟悉 GPU API，请先读[第 0 章](../00-基础概念/00-先修概念与术语.md)的 CPU/GPU/API 部分和[第 10 章](../02-运行与优化/10-Vulkan-GPU.md)的 Vulkan 入门。本章只解释“这些概念在 ncnn 源码中由谁实现”。
 
 ## 关键对象的分工
 
